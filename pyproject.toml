@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiny_computer"
+version = "0.1.0"
+description = "TinyRM-8: a register machine constructed inside ReLU neural network weights"
+readme = "README.md"
+requires-python = ">=3.12,<3.16"
+dependencies = [
+    "torch>=2.14.0",
+    "numpy>=2.5.0",
+    "fastapi>=0.160.0",
+    "uvicorn>=0.34.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=9.0.0",
+    "httpx>=0.28.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v --strict-markers"

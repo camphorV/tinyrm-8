@@ -1,0 +1,1084 @@
+{
+  "regimes": [
+    {
+      "regime": "trained_1step",
+      "epochs": [
+        {
+          "epoch": 1.0,
+          "loss": 0.5071824319087542,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.740504115819931
+        },
+        {
+          "epoch": 2.0,
+          "loss": 0.3579258269224411,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.8476028740406036
+        },
+        {
+          "epoch": 3.0,
+          "loss": 0.2583979341464165,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.8970696926116943
+        },
+        {
+          "epoch": 4.0,
+          "loss": 0.2027748295894036,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9134604036808014
+        },
+        {
+          "epoch": 5.0,
+          "loss": 0.16717180265830114,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9253637790679932
+        },
+        {
+          "epoch": 6.0,
+          "loss": 0.14881396713929299,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9313142895698547
+        },
+        {
+          "epoch": 7.0,
+          "loss": 0.13629638709318945,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9383031129837036
+        },
+        {
+          "epoch": 8.0,
+          "loss": 0.12283964569752033,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.942690521478653
+        },
+        {
+          "epoch": 9.0,
+          "loss": 0.11492419921052761,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9440456032752991
+        },
+        {
+          "epoch": 10.0,
+          "loss": 0.11097622509950246,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9450990259647369
+        },
+        {
+          "epoch": 11.0,
+          "loss": 0.10846185454955468,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9458740055561066
+        },
+        {
+          "epoch": 12.0,
+          "loss": 0.10655186210687344,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9467045068740845
+        },
+        {
+          "epoch": 13.0,
+          "loss": 0.10504041927365157,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9471582472324371
+        },
+        {
+          "epoch": 14.0,
+          "loss": 0.10397647464504609,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9474895894527435
+        },
+        {
+          "epoch": 15.0,
+          "loss": 0.10321574782331784,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9477625787258148
+        },
+        {
+          "epoch": 16.0,
+          "loss": 0.10269557703764011,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9478923082351685
+        },
+        {
+          "epoch": 17.0,
+          "loss": 0.10234971057910186,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9479843080043793
+        },
+        {
+          "epoch": 18.0,
+          "loss": 0.10211749890675911,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9479968845844269
+        },
+        {
+          "epoch": 19.0,
+          "loss": 0.10199249640871318,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9479924142360687
+        },
+        {
+          "epoch": 20.0,
+          "loss": 0.1019484091263551,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9480001032352448
+        }
+      ],
+      "initial_parameter_distance": null,
+      "final_parameter_distance": null,
+      "initial_accuracy": 0.0,
+      "final_accuracy": 0.001953125,
+      "duration_seconds": 43.55063159999554
+    },
+    {
+      "regime": "trained_5step_bptt",
+      "epochs": [
+        {
+          "epoch": 1.0,
+          "loss": 0.06751374853774905,
+          "unroll_steps": 1.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9469021558761597
+        },
+        {
+          "epoch": 2.0,
+          "loss": 0.04775125253945589,
+          "unroll_steps": 1.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9475910365581512
+        },
+        {
+          "epoch": 3.0,
+          "loss": 0.04554701689630747,
+          "unroll_steps": 1.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9473523497581482
+        },
+        {
+          "epoch": 4.0,
+          "loss": 0.04504463914781809,
+          "unroll_steps": 1.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9467643797397614
+        },
+        {
+          "epoch": 5.0,
+          "loss": 0.04471435879046718,
+          "unroll_steps": 1.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9467844069004059
+        },
+        {
+          "epoch": 6.0,
+          "loss": 0.044635721327116094,
+          "unroll_steps": 1.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.946538895368576
+        },
+        {
+          "epoch": 7.0,
+          "loss": 0.04454162980740269,
+          "unroll_steps": 1.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9467730224132538
+        },
+        {
+          "epoch": 8.0,
+          "loss": 0.14538629011561474,
+          "unroll_steps": 3.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.946325957775116
+        },
+        {
+          "epoch": 9.0,
+          "loss": 0.11991809060176213,
+          "unroll_steps": 3.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9460723996162415
+        },
+        {
+          "epoch": 10.0,
+          "loss": 0.11372326655934255,
+          "unroll_steps": 3.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.946018248796463
+        },
+        {
+          "epoch": 11.0,
+          "loss": 0.11164213996380568,
+          "unroll_steps": 3.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9462871551513672
+        },
+        {
+          "epoch": 12.0,
+          "loss": 0.11099087726324797,
+          "unroll_steps": 3.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9461773931980133
+        },
+        {
+          "epoch": 13.0,
+          "loss": 0.10936982433001201,
+          "unroll_steps": 3.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9461181163787842
+        },
+        {
+          "epoch": 14.0,
+          "loss": 0.10877979236344497,
+          "unroll_steps": 3.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9461238086223602
+        },
+        {
+          "epoch": 15.0,
+          "loss": 0.22885215344528356,
+          "unroll_steps": 5.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9459232985973358
+        },
+        {
+          "epoch": 16.0,
+          "loss": 0.2007214209685723,
+          "unroll_steps": 5.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9455778300762177
+        },
+        {
+          "epoch": 17.0,
+          "loss": 0.19162545477350554,
+          "unroll_steps": 5.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9457213878631592
+        },
+        {
+          "epoch": 18.0,
+          "loss": 0.19009793798128763,
+          "unroll_steps": 5.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9458211660385132
+        },
+        {
+          "epoch": 19.0,
+          "loss": 0.1892726675917705,
+          "unroll_steps": 5.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9458389580249786
+        },
+        {
+          "epoch": 20.0,
+          "loss": 0.18888385531802973,
+          "unroll_steps": 5.0,
+          "validation_unrolled_exact": 0.0,
+          "validation_exact": 0.001953125,
+          "validation_bitwise": 0.9458663761615753
+        }
+      ],
+      "initial_parameter_distance": null,
+      "final_parameter_distance": null,
+      "initial_accuracy": 0.0,
+      "final_accuracy": 0.001953125,
+      "duration_seconds": 34.804326899989974
+    },
+    {
+      "regime": "trained_from_constructed",
+      "epochs": [
+        {
+          "epoch": 1.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 2.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 3.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 4.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 5.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 6.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 7.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 8.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 9.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 10.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 11.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 12.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 13.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 14.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 15.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 16.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 17.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 18.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 19.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 20.0,
+          "loss": 0.0,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        }
+      ],
+      "initial_parameter_distance": 0.0,
+      "final_parameter_distance": 0.0,
+      "initial_accuracy": 1.0,
+      "final_accuracy": 1.0,
+      "duration_seconds": 41.20204209999065
+    },
+    {
+      "regime": "trained_from_perturbed_0.01",
+      "epochs": [
+        {
+          "epoch": 1.0,
+          "loss": 0.03327771338323752,
+          "validation_exact": 0.9854856431484222,
+          "validation_bitwise": 0.9996243715286255
+        },
+        {
+          "epoch": 2.0,
+          "loss": 0.004789036277753229,
+          "validation_exact": 0.9969922602176666,
+          "validation_bitwise": 0.9999231696128845
+        },
+        {
+          "epoch": 3.0,
+          "loss": 0.0018048691040931796,
+          "validation_exact": 0.9993836581707001,
+          "validation_bitwise": 0.9999874234199524
+        },
+        {
+          "epoch": 4.0,
+          "loss": 0.001018796178052584,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 5.0,
+          "loss": 0.0006870641052209509,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 6.0,
+          "loss": 0.0005090181463553259,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 7.0,
+          "loss": 0.0004012060574799155,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 8.0,
+          "loss": 0.00032990029042897123,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 9.0,
+          "loss": 0.00028017590394040616,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 10.0,
+          "loss": 0.0002442981709370939,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 11.0,
+          "loss": 0.00021830896898441447,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 12.0,
+          "loss": 0.0001985758383689711,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 13.0,
+          "loss": 0.0001837677338745636,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 14.0,
+          "loss": 0.00017297734843734174,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 15.0,
+          "loss": 0.0001646923636331056,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 16.0,
+          "loss": 0.00015908710207814016,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 17.0,
+          "loss": 0.0001551603485355512,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 18.0,
+          "loss": 0.00015284797747228414,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 19.0,
+          "loss": 0.00015147271094461664,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        },
+        {
+          "epoch": 20.0,
+          "loss": 0.00015104310799730368,
+          "validation_exact": 1.0,
+          "validation_bitwise": 1.0
+        }
+      ],
+      "initial_parameter_distance": 3.8396484214052724,
+      "final_parameter_distance": 3.996306274964133,
+      "initial_accuracy": 0.33443063497543335,
+      "final_accuracy": 1.0,
+      "duration_seconds": 41.24987410000176
+    },
+    {
+      "regime": "trained_from_perturbed_0.05",
+      "epochs": [
+        {
+          "epoch": 1.0,
+          "loss": 2.9649607157095885,
+          "validation_exact": 0.00244140625,
+          "validation_bitwise": 0.848826140165329
+        },
+        {
+          "epoch": 2.0,
+          "loss": 0.2482485450231112,
+          "validation_exact": 0.060252705588936806,
+          "validation_bitwise": 0.9235571026802063
+        },
+        {
+          "epoch": 3.0,
+          "loss": 0.1584238765331415,
+          "validation_exact": 0.2058325558900833,
+          "validation_bitwise": 0.9512410759925842
+        },
+        {
+          "epoch": 4.0,
+          "loss": 0.11529212578749046,
+          "validation_exact": 0.2575903683900833,
+          "validation_bitwise": 0.9577902853488922
+        },
+        {
+          "epoch": 5.0,
+          "loss": 0.09737929596732824,
+          "validation_exact": 0.28542640805244446,
+          "validation_bitwise": 0.9613169431686401
+        },
+        {
+          "epoch": 6.0,
+          "loss": 0.08770596837768188,
+          "validation_exact": 0.31011863052845,
+          "validation_bitwise": 0.9640746414661407
+        },
+        {
+          "epoch": 7.0,
+          "loss": 0.08059429635222141,
+          "validation_exact": 0.3371662050485611,
+          "validation_bitwise": 0.966688483953476
+        },
+        {
+          "epoch": 8.0,
+          "loss": 0.07499848726468208,
+          "validation_exact": 0.36220863461494446,
+          "validation_bitwise": 0.9687476754188538
+        },
+        {
+          "epoch": 9.0,
+          "loss": 0.07066328088060403,
+          "validation_exact": 0.38604235649108887,
+          "validation_bitwise": 0.9704169929027557
+        },
+        {
+          "epoch": 10.0,
+          "loss": 0.06721669425949073,
+          "validation_exact": 0.40600185096263885,
+          "validation_bitwise": 0.9715980887413025
+        },
+        {
+          "epoch": 11.0,
+          "loss": 0.06456805502948089,
+          "validation_exact": 0.4207223355770111,
+          "validation_bitwise": 0.9724289178848267
+        },
+        {
+          "epoch": 12.0,
+          "loss": 0.06253330036997795,
+          "validation_exact": 0.43487448990345,
+          "validation_bitwise": 0.9732568562030792
+        },
+        {
+          "epoch": 13.0,
+          "loss": 0.06103470018849923,
+          "validation_exact": 0.44355548918247223,
+          "validation_bitwise": 0.9736728072166443
+        },
+        {
+          "epoch": 14.0,
+          "loss": 0.059923202993396,
+          "validation_exact": 0.4483622610569,
+          "validation_bitwise": 0.9739437103271484
+        },
+        {
+          "epoch": 15.0,
+          "loss": 0.05910351643195519,
+          "validation_exact": 0.4536513090133667,
+          "validation_bitwise": 0.9742094278335571
+        },
+        {
+          "epoch": 16.0,
+          "loss": 0.05855030972415056,
+          "validation_exact": 0.45717133581638336,
+          "validation_bitwise": 0.9743950963020325
+        },
+        {
+          "epoch": 17.0,
+          "loss": 0.058185381289476,
+          "validation_exact": 0.4600990116596222,
+          "validation_bitwise": 0.9745370149612427
+        },
+        {
+          "epoch": 18.0,
+          "loss": 0.057960160076618195,
+          "validation_exact": 0.4608614593744278,
+          "validation_bitwise": 0.9745673835277557
+        },
+        {
+          "epoch": 19.0,
+          "loss": 0.05786381160410551,
+          "validation_exact": 0.4616178870201111,
+          "validation_bitwise": 0.9745854139328003
+        },
+        {
+          "epoch": 20.0,
+          "loss": 0.057830277018440075,
+          "validation_exact": 0.46148981153964996,
+          "validation_bitwise": 0.9745852053165436
+        }
+      ],
+      "initial_parameter_distance": 19.198242107026363,
+      "final_parameter_distance": 18.993643959730225,
+      "initial_accuracy": 0.0,
+      "final_accuracy": 0.46148981153964996,
+      "duration_seconds": 44.236193300021114
+    },
+    {
+      "regime": "trained_from_perturbed_0.10",
+      "epochs": [
+        {
+          "epoch": 1.0,
+          "loss": 1912.8004504067776,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.6433262825012207
+        },
+        {
+          "epoch": 2.0,
+          "loss": 0.655756277915759,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.6925399005413055
+        },
+        {
+          "epoch": 3.0,
+          "loss": 0.562203273559228,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.7369044125080109
+        },
+        {
+          "epoch": 4.0,
+          "loss": 0.48243912022847396,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.7736563980579376
+        },
+        {
+          "epoch": 5.0,
+          "loss": 0.4250801637386664,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8020958602428436
+        },
+        {
+          "epoch": 6.0,
+          "loss": 0.3851766062852664,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.824259877204895
+        },
+        {
+          "epoch": 7.0,
+          "loss": 0.3568652421236038,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8389846682548523
+        },
+        {
+          "epoch": 8.0,
+          "loss": 0.336511682623472,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8482697010040283
+        },
+        {
+          "epoch": 9.0,
+          "loss": 0.32162386866716236,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8547185659408569
+        },
+        {
+          "epoch": 10.0,
+          "loss": 0.3104923378962737,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8585328459739685
+        },
+        {
+          "epoch": 11.0,
+          "loss": 0.30256766921434647,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8610694706439972
+        },
+        {
+          "epoch": 12.0,
+          "loss": 0.2969260586377902,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.862587571144104
+        },
+        {
+          "epoch": 13.0,
+          "loss": 0.29293195253763443,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.863491415977478
+        },
+        {
+          "epoch": 14.0,
+          "loss": 0.2901568749012091,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8640762567520142
+        },
+        {
+          "epoch": 15.0,
+          "loss": 0.2882242397620128,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8644450008869171
+        },
+        {
+          "epoch": 16.0,
+          "loss": 0.28690035755817705,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.864716112613678
+        },
+        {
+          "epoch": 17.0,
+          "loss": 0.2860732953517865,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8648480474948883
+        },
+        {
+          "epoch": 18.0,
+          "loss": 0.28557587357667774,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8649332225322723
+        },
+        {
+          "epoch": 19.0,
+          "loss": 0.2853415237787442,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.864928126335144
+        },
+        {
+          "epoch": 20.0,
+          "loss": 0.2852901839292966,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8649515211582184
+        }
+      ],
+      "initial_parameter_distance": 38.39648421405273,
+      "final_parameter_distance": 38.219395947085765,
+      "initial_accuracy": 0.0,
+      "final_accuracy": 0.0,
+      "duration_seconds": 44.30197309999494
+    },
+    {
+      "regime": "hybrid_frozen_alu",
+      "epochs": [
+        {
+          "epoch": 1.0,
+          "loss": 0.44038502146036196,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.8594335317611694
+        },
+        {
+          "epoch": 2.0,
+          "loss": 0.2298309115263132,
+          "validation_exact": 0.0,
+          "validation_bitwise": 0.909898042678833
+        },
+        {
+          "epoch": 3.0,
+          "loss": 0.17440325862322098,
+          "validation_exact": 0.0020811987633351237,
+          "validation_bitwise": 0.9158703088760376
+        },
+        {
+          "epoch": 4.0,
+          "loss": 0.164533742918418,
+          "validation_exact": 0.0023373463191092014,
+          "validation_bitwise": 0.9174956679344177
+        },
+        {
+          "epoch": 5.0,
+          "loss": 0.1615200468744987,
+          "validation_exact": 0.0032218557316809893,
+          "validation_bitwise": 0.9192150831222534
+        },
+        {
+          "epoch": 6.0,
+          "loss": 0.1590012457126226,
+          "validation_exact": 0.0029476978816092014,
+          "validation_bitwise": 0.9203581511974335
+        },
+        {
+          "epoch": 7.0,
+          "loss": 0.15585902753548744,
+          "validation_exact": 0.0030757716158404946,
+          "validation_bitwise": 0.9209029674530029
+        },
+        {
+          "epoch": 8.0,
+          "loss": 0.15394135870230505,
+          "validation_exact": 0.0030757716158404946,
+          "validation_bitwise": 0.9214437305927277
+        },
+        {
+          "epoch": 9.0,
+          "loss": 0.1526418754305595,
+          "validation_exact": 0.003331919200718403,
+          "validation_bitwise": 0.9221441745758057
+        },
+        {
+          "epoch": 10.0,
+          "loss": 0.15090456681373793,
+          "validation_exact": 0.0035880666691809893,
+          "validation_bitwise": 0.9230127930641174
+        },
+        {
+          "epoch": 11.0,
+          "loss": 0.1493426996927995,
+          "validation_exact": 0.0037101369816809893,
+          "validation_bitwise": 0.9236579537391663
+        },
+        {
+          "epoch": 12.0,
+          "loss": 0.1480223297690734,
+          "validation_exact": 0.0038382108323276043,
+          "validation_bitwise": 0.9244438111782074
+        },
+        {
+          "epoch": 13.0,
+          "loss": 0.14706477866722986,
+          "validation_exact": 0.0037161405198276043,
+          "validation_bitwise": 0.9246582090854645
+        },
+        {
+          "epoch": 14.0,
+          "loss": 0.14650725420468894,
+          "validation_exact": 0.0035880666691809893,
+          "validation_bitwise": 0.9247515499591827
+        },
+        {
+          "epoch": 15.0,
+          "loss": 0.14608076959848404,
+          "validation_exact": 0.0035880666691809893,
+          "validation_bitwise": 0.9249247610569
+        },
+        {
+          "epoch": 16.0,
+          "loss": 0.14574403965320343,
+          "validation_exact": 0.003459992934949696,
+          "validation_bitwise": 0.9249911308288574
+        },
+        {
+          "epoch": 17.0,
+          "loss": 0.14555778507238779,
+          "validation_exact": 0.003459992934949696,
+          "validation_bitwise": 0.9250605702400208
+        },
+        {
+          "epoch": 18.0,
+          "loss": 0.14540562148277575,
+          "validation_exact": 0.003459992934949696,
+          "validation_bitwise": 0.9250943064689636
+        },
+        {
+          "epoch": 19.0,
+          "loss": 0.1453222177731685,
+          "validation_exact": 0.003459992934949696,
+          "validation_bitwise": 0.9250946938991547
+        },
+        {
+          "epoch": 20.0,
+          "loss": 0.1453051188817391,
+          "validation_exact": 0.003459992934949696,
+          "validation_bitwise": 0.9251073896884918
+        }
+      ],
+      "initial_parameter_distance": null,
+      "final_parameter_distance": null,
+      "initial_accuracy": 0.0,
+      "final_accuracy": 0.003459992934949696,
+      "duration_seconds": 28.55642939999234
+    },
+    {
+      "regime": "hybrid_frozen_control",
+      "epochs": [
+        {
+          "epoch": 1.0,
+          "loss": 0.04576434491154475,
+          "validation_exact": 0.5790615379810333,
+          "validation_bitwise": 0.9739927053451538
+        },
+        {
+          "epoch": 2.0,
+          "loss": 0.045194862314905875,
+          "validation_exact": 0.5790615379810333,
+          "validation_bitwise": 0.9739927053451538
+        },
+        {
+          "epoch": 3.0,
+          "loss": 0.04518757946789265,
+          "validation_exact": 0.5790615379810333,
+          "validation_bitwise": 0.9739927053451538
+        },
+        {
+          "epoch": 4.0,
+          "loss": 0.04517155379439012,
+          "validation_exact": 0.5790615379810333,
+          "validation_bitwise": 0.9739927053451538
+        },
+        {
+          "epoch": 5.0,
+          "loss": 0.04518602745464215,
+          "validation_exact": 0.5790615379810333,
+          "validation_bitwise": 0.9739927053451538
+        },
+        {
+          "epoch": 6.0,
+          "loss": 0.045178687295470484,
+          "validation_exact": 0.5790615379810333,
+          "validation_bitwise": 0.9739927053451538
+        },
+        {
+          "epoch": 7.0,
+          "loss": 0.04518524189599049,
+          "validation_exact": 0.5790615379810333,
+          "validation_bitwise": 0.9739927053451538
+        },
+        {
+          "epoch": 8.0,
+          "loss": 0.0451739160105204,
+          "validation_exact": 0.5790615379810333,
+          "validation_bitwise": 0.9739927053451538
+        },
+        {
+          "epoch": 9.0,
+          "loss": 0.044910201420768715,
+          "validation_exact": 0.5904801189899445,
+          "validation_bitwise": 0.9737398624420166
+        },
+        {
+          "epoch": 10.0,
+          "loss": 0.033414869712522395,
+          "validation_exact": 0.7219678461551666,
+          "validation_bitwise": 0.9798256158828735
+        },
+        {
+          "epoch": 11.0,
+          "loss": 0.03238606803978865,
+          "validation_exact": 0.7219678461551666,
+          "validation_bitwise": 0.9798256158828735
+        },
+        {
+          "epoch": 12.0,
+          "loss": 0.03236660922471529,
+          "validation_exact": 0.7219678461551666,
+          "validation_bitwise": 0.9798256158828735
+        },
+        {
+          "epoch": 13.0,
+          "loss": 0.03235761983654438,
+          "validation_exact": 0.7219678461551666,
+          "validation_bitwise": 0.9798256158828735
+        },
+        {
+          "epoch": 14.0,
+          "loss": 0.03233675157221464,
+          "validation_exact": 0.7219678461551666,
+          "validation_bitwise": 0.9798256158828735
+        },
+        {
+          "epoch": 15.0,
+          "loss": 0.03230905186575957,
+          "validation_exact": 0.7219678461551666,
+          "validation_bitwise": 0.9798256158828735
+        },
+        {
+          "epoch": 16.0,
+          "loss": 0.032269672180215515,
+          "validation_exact": 0.7219678461551666,
+          "validation_bitwise": 0.9798256158828735
+        },
+        {
+          "epoch": 17.0,
+          "loss": 0.032203040109613,
+          "validation_exact": 0.7219678461551666,
+          "validation_bitwise": 0.9798256158828735
+        },
+        {
+          "epoch": 18.0,
+          "loss": 0.03213640937629419,
+          "validation_exact": 0.7219678461551666,
+          "validation_bitwise": 0.9798282086849213
+        },
+        {
+          "epoch": 19.0,
+          "loss": 0.03210282547829243,
+          "validation_exact": 0.7219678461551666,
+          "validation_bitwise": 0.979833334684372
+        },
+        {
+          "epoch": 20.0,
+          "loss": 0.032091749497713186,
+          "validation_exact": 0.7219678461551666,
+          "validation_bitwise": 0.979833334684372
+        }
+      ],
+      "initial_parameter_distance": null,
+      "final_parameter_distance": null,
+      "initial_accuracy": 0.5790615379810333,
+      "final_accuracy": 0.7219678461551666,
+      "duration_seconds": 27.95658969998476
+    }
+  ]
+}

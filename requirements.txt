@@ -1,0 +1,2 @@
+# Install the PyTorch build for your device first, as described in README.md.
+-e .[test]
